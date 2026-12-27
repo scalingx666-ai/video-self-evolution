@@ -1,0 +1,8 @@
+# runtime
+numpy>=1.26
+pandas>=2.2
+scipy>=1.11
+
+# dev / test
+pytest>=8
+jsonschema>=4.20
