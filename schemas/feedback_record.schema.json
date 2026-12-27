@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/scalingx666-ai/video-self-evolution/schemas/feedback_record.schema.json",
+  "title": "FeedbackRecord",
+  "description": "发布后回流的真实指标，用于残差计算与再校准。",
+  "type": "object",
+  "required": [
+    "id",
+    "genome_id",
+    "platform",
+    "metrics",
+    "ingested_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "genome_id": {
+      "type": "string"
+    },
+    "post_id": {
+      "type": "string"
+    },
+    "platform": {
+      "type": "string"
+    },
+    "metrics": {
+      "type": "object",
+      "properties": {
+        "views_24h": {
+          "type": "number",
+          "minimum": 0
+        },
+        "likes_24h": {
+          "type": "number",
+          "minimum": 0
+        },
+        "comments_24h": {
+          "type": "number",
+          "minimum": 0
+        },
+        "shares_24h": {
+          "type": "number",
+          "minimum": 0
+        },
+        "saves_24h": {
+          "type": "number",
+          "minimum": 0
+        },
+        "follows_24h": {
+          "type": "number",
+          "minimum": 0
+        },
+        "tips_gross_24h": {
+          "type": "number",
+          "minimum": 0
+        },
+        "tips_net_24h": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "metrics_72h": {
+      "type": "object"
+    },
+    "ingested_at": {
+      "type": "string"
+    }
+  }
+}

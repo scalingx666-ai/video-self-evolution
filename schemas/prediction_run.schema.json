@@ -1,0 +1,188 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/scalingx666-ai/video-self-evolution/schemas/prediction_run.schema.json",
+  "title": "PredictionRun",
+  "description": "一次预测运行的输出：分布（p10/p50/p90）、爆款概率、打赏与归因；带校准版本与成本。",
+  "type": "object",
+  "required": [
+    "id",
+    "genome_id",
+    "tier",
+    "horizon_h",
+    "platform",
+    "prediction"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "genome_id": {
+      "type": "string"
+    },
+    "tier": {
+      "type": "string",
+      "enum": [
+        "surrogate",
+        "small",
+        "large"
+      ]
+    },
+    "population": {
+      "type": "object",
+      "properties": {
+        "n_agents": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sample": {
+          "type": "string"
+        },
+        "seed": {
+          "type": "integer"
+        }
+      }
+    },
+    "horizon_h": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "platform": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "prediction": {
+      "type": "object",
+      "required": [
+        "views",
+        "completion_rate",
+        "viral_prob"
+      ],
+      "properties": {
+        "views": {
+          "$ref": "#/$defs/quantiles"
+        },
+        "completion_rate": {
+          "$ref": "#/$defs/quantiles"
+        },
+        "like_rate": {
+          "type": "object"
+        },
+        "comment_rate": {
+          "type": "object"
+        },
+        "share_rate": {
+          "type": "object"
+        },
+        "follow_rate": {
+          "type": "object"
+        },
+        "tips": {
+          "type": "object",
+          "properties": {
+            "p_gross_gt_0": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "gross_p50": {
+              "type": "number",
+              "minimum": 0
+            },
+            "gross_p90": {
+              "type": "number",
+              "minimum": 0
+            },
+            "net_p50": {
+              "type": "number",
+              "minimum": 0
+            },
+            "net_p90": {
+              "type": "number",
+              "minimum": 0
+            }
+          }
+        },
+        "viral_prob": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "drivers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "feature",
+              "delta_p50_views"
+            ],
+            "properties": {
+              "feature": {
+                "type": "string"
+              },
+              "delta_p50_views": {
+                "type": "number"
+              },
+              "ci": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "calibration": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "type": "string"
+        },
+        "global_": {
+          "type": "boolean"
+        }
+      }
+    },
+    "cost": {
+      "type": "object",
+      "properties": {
+        "llm_usd": {
+          "type": "number",
+          "minimum": 0
+        },
+        "gpu_sec": {
+          "type": "number",
+          "minimum": 0
+        },
+        "total_usd": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    }
+  },
+  "$defs": {
+    "quantiles": {
+      "type": "object",
+      "required": [
+        "p10",
+        "p50",
+        "p90"
+      ],
+      "properties": {
+        "p10": {
+          "type": "number"
+        },
+        "p50": {
+          "type": "number"
+        },
+        "p90": {
+          "type": "number"
+        }
+      }
+    }
+  }
+}

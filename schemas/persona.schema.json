@@ -1,0 +1,128 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/scalingx666-ai/video-self-evolution/schemas/persona.schema.json",
+  "title": "Persona",
+  "description": "模拟人群中的单个 agent；分层采样 + 行为参数 + 钱包。",
+  "type": "object",
+  "required": [
+    "id",
+    "stratum",
+    "demographics",
+    "interests",
+    "behavior"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "stratum": {
+      "type": "string"
+    },
+    "demographics": {
+      "type": "object",
+      "properties": {
+        "age_band": {
+          "type": "string"
+        },
+        "gender": {
+          "type": "string"
+        },
+        "city_tier": {
+          "type": "string"
+        },
+        "platform": {
+          "type": "string"
+        }
+      }
+    },
+    "interests": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      }
+    },
+    "behavior": {
+      "type": "object",
+      "required": [
+        "activity",
+        "curiosity",
+        "completion_patience",
+        "like_propensity",
+        "tip_propensity"
+      ],
+      "properties": {
+        "activity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "curiosity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "completion_patience": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "like_propensity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "comment_propensity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "share_propensity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "save_propensity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "follow_propensity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "tip_propensity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "price_sensitivity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "social_influence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "wallet": {
+      "type": "object",
+      "properties": {
+        "daily_budget": {
+          "type": "number",
+          "minimum": 0
+        },
+        "remaining": {
+          "type": "number",
+          "minimum": 0
+        },
+        "currency": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
