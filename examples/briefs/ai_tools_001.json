@@ -1,0 +1,25 @@
+{
+  "project_id": "p_demo_ai_tools",
+  "topic": "AI 工具效率提升",
+  "platform": "douyin",
+  "audience": "18-30 岁职场新人",
+  "goal": "views",
+  "duration_ms": 20000,
+  "pain_point": "每天花 2 小时整理报表和会议纪要",
+  "promise": "3 个 AI 工具，把 2 小时压到 8 分钟",
+  "key_points": [
+    "自动整理表格：一句话生成周报",
+    "会议录音转纪要：重点自动标红",
+    "一键生成汇报图：直接发群里"
+  ],
+  "cta": "评论区扣 1，发你工具清单",
+  "cover_text": "2 小时 → 8 分钟",
+  "tag": "AI 工具 · 效率",
+  "hashtags": [
+    "#AI工具",
+    "#效率",
+    "#职场"
+  ],
+  "style": "快节奏口播 + 大字幕",
+  "variants": 3
+}

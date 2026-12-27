@@ -1,0 +1,38 @@
+{
+  "events": [
+    {
+      "stage": "concepts",
+      "provider": "template-director",
+      "units": 3,
+      "unit": "concepts",
+      "usd": 0.0,
+      "note": "mock / template director has zero marginal cost"
+    },
+    {
+      "stage": "assets",
+      "provider": "mock-pil+numpy",
+      "units": 6,
+      "unit": "images",
+      "usd": 0.0,
+      "note": "g_01_pov"
+    },
+    {
+      "stage": "assets",
+      "provider": "mock-pil+numpy",
+      "units": 6,
+      "unit": "images",
+      "usd": 0.0,
+      "note": "g_02_conflict"
+    },
+    {
+      "stage": "assets",
+      "provider": "mock-pil+numpy",
+      "units": 6,
+      "unit": "images",
+      "usd": 0.0,
+      "note": "g_03_listicle"
+    }
+  ],
+  "total_usd": 0.0,
+  "note": "Mock providers have zero marginal cost; real adapters populate usd via their own pricing."
+}

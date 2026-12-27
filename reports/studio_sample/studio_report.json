@@ -1,0 +1,228 @@
+{
+  "project_id": "p_demo_ai_tools",
+  "generated_at": "2026-12-27T09:45:19Z",
+  "brief": {
+    "project_id": "p_demo_ai_tools",
+    "topic": "AI 工具效率提升",
+    "platform": "douyin",
+    "audience": "18-30 岁职场新人",
+    "goal": "views",
+    "duration_ms": 20000,
+    "pain_point": "每天花 2 小时整理报表和会议纪要",
+    "promise": "3 个 AI 工具，把 2 小时压到 8 分钟",
+    "key_points": [
+      "自动整理表格：一句话生成周报",
+      "会议录音转纪要：重点自动标红",
+      "一键生成汇报图：直接发群里"
+    ],
+    "cta": "评论区扣 1，发你工具清单",
+    "cover_text": "2 小时 → 8 分钟",
+    "tag": "AI 工具 · 效率",
+    "hashtags": [
+      "#AI工具",
+      "#效率",
+      "#职场"
+    ],
+    "style": "快节奏口播 + 大字幕",
+    "variants": 3
+  },
+  "n_variants": 3,
+  "all_qc_passed": true,
+  "variants": [
+    {
+      "genome_id": "g_01_pov",
+      "pattern": "pov",
+      "title": "POV：3 个 AI 工具，把 2 小时压到 8 分钟",
+      "hook": "POV：下班前 10 分钟，老板突然让你交结果——",
+      "stage": "READY_FOR_PREDICTION",
+      "qc_passed": true,
+      "qc": {
+        "checks": {
+          "file_exists": true,
+          "duration_ok": true,
+          "resolution_720x1280": true,
+          "video_h264": true,
+          "audio_present": true,
+          "loudness_ok": true,
+          "cover_exists": true,
+          "subtitles_present": true,
+          "hook_present": true,
+          "shots_sum_to_target": true,
+          "structure_ok": true
+        },
+        "facts": {
+          "duration_ms": 20000.0,
+          "target_ms": 20000,
+          "mp4": {
+            "duration_s": 20.0,
+            "size_bytes": 987012,
+            "width": 720,
+            "height": 1280,
+            "video_codec": "h264",
+            "audio_codec": "aac",
+            "fps": "24/1"
+          },
+          "volume": {
+            "mean_volume_db": -16.2,
+            "max_volume_db": -1.0
+          },
+          "shots": 6,
+          "subs_lines": 6
+        }
+      },
+      "duration_ms": 20000,
+      "shots": 6,
+      "subs_lines": 6,
+      "paths": {
+        "dir": "variants/g_01_pov",
+        "mp4": "variants/g_01_pov/final.mp4",
+        "cover": "variants/g_01_pov/cover.png",
+        "genome": "variants/g_01_pov/genome.json",
+        "qc": "variants/g_01_pov/qc.json"
+      }
+    },
+    {
+      "genome_id": "g_02_conflict",
+      "pattern": "conflict",
+      "title": "别再用老办法了！3 个 AI 工具，把 2 小时压到 8 分钟",
+      "hook": "别再用老办法了：每天花 2 小时整理报表和会议纪要，你每多花一分钟都在亏。",
+      "stage": "READY_FOR_PREDICTION",
+      "qc_passed": true,
+      "qc": {
+        "checks": {
+          "file_exists": true,
+          "duration_ok": true,
+          "resolution_720x1280": true,
+          "video_h264": true,
+          "audio_present": true,
+          "loudness_ok": true,
+          "cover_exists": true,
+          "subtitles_present": true,
+          "hook_present": true,
+          "shots_sum_to_target": true,
+          "structure_ok": true
+        },
+        "facts": {
+          "duration_ms": 20000.0,
+          "target_ms": 20000,
+          "mp4": {
+            "duration_s": 20.0,
+            "size_bytes": 1010007,
+            "width": 720,
+            "height": 1280,
+            "video_codec": "h264",
+            "audio_codec": "aac",
+            "fps": "24/1"
+          },
+          "volume": {
+            "mean_volume_db": -16.2,
+            "max_volume_db": -1.0
+          },
+          "shots": 6,
+          "subs_lines": 6
+        }
+      },
+      "duration_ms": 20000,
+      "shots": 6,
+      "subs_lines": 6,
+      "paths": {
+        "dir": "variants/g_02_conflict",
+        "mp4": "variants/g_02_conflict/final.mp4",
+        "cover": "variants/g_02_conflict/cover.png",
+        "genome": "variants/g_02_conflict/genome.json",
+        "qc": "variants/g_02_conflict/qc.json"
+      }
+    },
+    {
+      "genome_id": "g_03_listicle",
+      "pattern": "listicle",
+      "title": "3 个方法，3 个 AI 工具，把 2 小时压到 8 分钟",
+      "hook": "3 个方法，最后一个我每天都在用。",
+      "stage": "READY_FOR_PREDICTION",
+      "qc_passed": true,
+      "qc": {
+        "checks": {
+          "file_exists": true,
+          "duration_ok": true,
+          "resolution_720x1280": true,
+          "video_h264": true,
+          "audio_present": true,
+          "loudness_ok": true,
+          "cover_exists": true,
+          "subtitles_present": true,
+          "hook_present": true,
+          "shots_sum_to_target": true,
+          "structure_ok": true
+        },
+        "facts": {
+          "duration_ms": 20000.0,
+          "target_ms": 20000,
+          "mp4": {
+            "duration_s": 20.0,
+            "size_bytes": 986275,
+            "width": 720,
+            "height": 1280,
+            "video_codec": "h264",
+            "audio_codec": "aac",
+            "fps": "24/1"
+          },
+          "volume": {
+            "mean_volume_db": -16.2,
+            "max_volume_db": -1.0
+          },
+          "shots": 6,
+          "subs_lines": 6
+        }
+      },
+      "duration_ms": 20000,
+      "shots": 6,
+      "subs_lines": 6,
+      "paths": {
+        "dir": "variants/g_03_listicle",
+        "mp4": "variants/g_03_listicle/final.mp4",
+        "cover": "variants/g_03_listicle/cover.png",
+        "genome": "variants/g_03_listicle/genome.json",
+        "qc": "variants/g_03_listicle/qc.json"
+      }
+    }
+  ],
+  "cost": {
+    "events": [
+      {
+        "stage": "concepts",
+        "provider": "template-director",
+        "units": 3,
+        "unit": "concepts",
+        "usd": 0.0,
+        "note": "mock / template director has zero marginal cost"
+      },
+      {
+        "stage": "assets",
+        "provider": "mock-pil+numpy",
+        "units": 6,
+        "unit": "images",
+        "usd": 0.0,
+        "note": "g_01_pov"
+      },
+      {
+        "stage": "assets",
+        "provider": "mock-pil+numpy",
+        "units": 6,
+        "unit": "images",
+        "usd": 0.0,
+        "note": "g_02_conflict"
+      },
+      {
+        "stage": "assets",
+        "provider": "mock-pil+numpy",
+        "units": 6,
+        "unit": "images",
+        "usd": 0.0,
+        "note": "g_03_listicle"
+      }
+    ],
+    "total_usd": 0.0,
+    "note": "Mock providers have zero marginal cost; real adapters populate usd via their own pricing."
+  },
+  "state_file": "project.json"
+}

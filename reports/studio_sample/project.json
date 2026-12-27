@@ -1,0 +1,383 @@
+{
+  "project_id": "p_demo_ai_tools",
+  "brief": {
+    "project_id": "p_demo_ai_tools",
+    "topic": "AI 工具效率提升",
+    "platform": "douyin",
+    "audience": "18-30 岁职场新人",
+    "goal": "views",
+    "duration_ms": 20000,
+    "pain_point": "每天花 2 小时整理报表和会议纪要",
+    "promise": "3 个 AI 工具，把 2 小时压到 8 分钟",
+    "key_points": [
+      "自动整理表格：一句话生成周报",
+      "会议录音转纪要：重点自动标红",
+      "一键生成汇报图：直接发群里"
+    ],
+    "cta": "评论区扣 1，发你工具清单",
+    "cover_text": "2 小时 → 8 分钟",
+    "tag": "AI 工具 · 效率",
+    "hashtags": [
+      "#AI工具",
+      "#效率",
+      "#职场"
+    ],
+    "style": "快节奏口播 + 大字幕",
+    "variants": 3
+  },
+  "project_state": "READY_FOR_PREDICTION",
+  "variants": {
+    "g_01_pov": {
+      "stage": "READY_FOR_PREDICTION",
+      "stages": [
+        {
+          "scope": "variant",
+          "genome_id": "g_01_pov",
+          "state": "CONCEPTS",
+          "at": "2026-12-27T09:44:19Z",
+          "pattern": "pov"
+        },
+        {
+          "scope": "variant",
+          "genome_id": "g_01_pov",
+          "state": "SCRIPT",
+          "at": "2026-12-27T09:44:19Z"
+        },
+        {
+          "scope": "variant",
+          "genome_id": "g_01_pov",
+          "state": "STORYBOARD",
+          "at": "2026-12-27T09:44:19Z"
+        },
+        {
+          "scope": "variant",
+          "genome_id": "g_01_pov",
+          "state": "ASSETS",
+          "at": "2026-12-27T09:44:19Z"
+        },
+        {
+          "scope": "variant",
+          "genome_id": "g_01_pov",
+          "state": "ASSEMBLY",
+          "at": "2026-12-27T09:44:20Z"
+        },
+        {
+          "scope": "variant",
+          "genome_id": "g_01_pov",
+          "state": "PACKAGING",
+          "at": "2026-12-27T09:44:39Z"
+        },
+        {
+          "scope": "variant",
+          "genome_id": "g_01_pov",
+          "state": "QC",
+          "at": "2026-12-27T09:44:39Z"
+        },
+        {
+          "scope": "variant",
+          "genome_id": "g_01_pov",
+          "state": "READY_FOR_PREDICTION",
+          "at": "2026-12-27T09:44:39Z",
+          "qc_passed": true
+        }
+      ]
+    },
+    "g_02_conflict": {
+      "stage": "READY_FOR_PREDICTION",
+      "stages": [
+        {
+          "scope": "variant",
+          "genome_id": "g_02_conflict",
+          "state": "CONCEPTS",
+          "at": "2026-12-27T09:44:39Z",
+          "pattern": "conflict"
+        },
+        {
+          "scope": "variant",
+          "genome_id": "g_02_conflict",
+          "state": "SCRIPT",
+          "at": "2026-12-27T09:44:39Z"
+        },
+        {
+          "scope": "variant",
+          "genome_id": "g_02_conflict",
+          "state": "STORYBOARD",
+          "at": "2026-12-27T09:44:39Z"
+        },
+        {
+          "scope": "variant",
+          "genome_id": "g_02_conflict",
+          "state": "ASSETS",
+          "at": "2026-12-27T09:44:39Z"
+        },
+        {
+          "scope": "variant",
+          "genome_id": "g_02_conflict",
+          "state": "ASSEMBLY",
+          "at": "2026-12-27T09:44:40Z"
+        },
+        {
+          "scope": "variant",
+          "genome_id": "g_02_conflict",
+          "state": "PACKAGING",
+          "at": "2026-12-27T09:44:59Z"
+        },
+        {
+          "scope": "variant",
+          "genome_id": "g_02_conflict",
+          "state": "QC",
+          "at": "2026-12-27T09:44:59Z"
+        },
+        {
+          "scope": "variant",
+          "genome_id": "g_02_conflict",
+          "state": "READY_FOR_PREDICTION",
+          "at": "2026-12-27T09:44:59Z",
+          "qc_passed": true
+        }
+      ]
+    },
+    "g_03_listicle": {
+      "stage": "READY_FOR_PREDICTION",
+      "stages": [
+        {
+          "scope": "variant",
+          "genome_id": "g_03_listicle",
+          "state": "CONCEPTS",
+          "at": "2026-12-27T09:44:59Z",
+          "pattern": "listicle"
+        },
+        {
+          "scope": "variant",
+          "genome_id": "g_03_listicle",
+          "state": "SCRIPT",
+          "at": "2026-12-27T09:44:59Z"
+        },
+        {
+          "scope": "variant",
+          "genome_id": "g_03_listicle",
+          "state": "STORYBOARD",
+          "at": "2026-12-27T09:44:59Z"
+        },
+        {
+          "scope": "variant",
+          "genome_id": "g_03_listicle",
+          "state": "ASSETS",
+          "at": "2026-12-27T09:44:59Z"
+        },
+        {
+          "scope": "variant",
+          "genome_id": "g_03_listicle",
+          "state": "ASSEMBLY",
+          "at": "2026-12-27T09:45:00Z"
+        },
+        {
+          "scope": "variant",
+          "genome_id": "g_03_listicle",
+          "state": "PACKAGING",
+          "at": "2026-12-27T09:45:19Z"
+        },
+        {
+          "scope": "variant",
+          "genome_id": "g_03_listicle",
+          "state": "QC",
+          "at": "2026-12-27T09:45:19Z"
+        },
+        {
+          "scope": "variant",
+          "genome_id": "g_03_listicle",
+          "state": "READY_FOR_PREDICTION",
+          "at": "2026-12-27T09:45:19Z",
+          "qc_passed": true
+        }
+      ]
+    }
+  },
+  "history": [
+    {
+      "scope": "project",
+      "state": "BRIEF",
+      "at": "2026-12-27T09:44:19Z"
+    },
+    {
+      "scope": "project",
+      "state": "CONCEPTS",
+      "at": "2026-12-27T09:44:19Z",
+      "n": 3
+    },
+    {
+      "scope": "variant",
+      "genome_id": "g_01_pov",
+      "state": "CONCEPTS",
+      "at": "2026-12-27T09:44:19Z",
+      "pattern": "pov"
+    },
+    {
+      "scope": "variant",
+      "genome_id": "g_01_pov",
+      "state": "SCRIPT",
+      "at": "2026-12-27T09:44:19Z"
+    },
+    {
+      "scope": "variant",
+      "genome_id": "g_01_pov",
+      "state": "STORYBOARD",
+      "at": "2026-12-27T09:44:19Z"
+    },
+    {
+      "scope": "variant",
+      "genome_id": "g_01_pov",
+      "state": "ASSETS",
+      "at": "2026-12-27T09:44:19Z"
+    },
+    {
+      "scope": "variant",
+      "genome_id": "g_01_pov",
+      "state": "ASSEMBLY",
+      "at": "2026-12-27T09:44:20Z"
+    },
+    {
+      "scope": "variant",
+      "genome_id": "g_01_pov",
+      "state": "PACKAGING",
+      "at": "2026-12-27T09:44:39Z"
+    },
+    {
+      "scope": "variant",
+      "genome_id": "g_01_pov",
+      "state": "QC",
+      "at": "2026-12-27T09:44:39Z"
+    },
+    {
+      "scope": "variant",
+      "genome_id": "g_01_pov",
+      "state": "READY_FOR_PREDICTION",
+      "at": "2026-12-27T09:44:39Z",
+      "qc_passed": true
+    },
+    {
+      "scope": "variant",
+      "genome_id": "g_02_conflict",
+      "state": "CONCEPTS",
+      "at": "2026-12-27T09:44:39Z",
+      "pattern": "conflict"
+    },
+    {
+      "scope": "variant",
+      "genome_id": "g_02_conflict",
+      "state": "SCRIPT",
+      "at": "2026-12-27T09:44:39Z"
+    },
+    {
+      "scope": "variant",
+      "genome_id": "g_02_conflict",
+      "state": "STORYBOARD",
+      "at": "2026-12-27T09:44:39Z"
+    },
+    {
+      "scope": "variant",
+      "genome_id": "g_02_conflict",
+      "state": "ASSETS",
+      "at": "2026-12-27T09:44:39Z"
+    },
+    {
+      "scope": "variant",
+      "genome_id": "g_02_conflict",
+      "state": "ASSEMBLY",
+      "at": "2026-12-27T09:44:40Z"
+    },
+    {
+      "scope": "variant",
+      "genome_id": "g_02_conflict",
+      "state": "PACKAGING",
+      "at": "2026-12-27T09:44:59Z"
+    },
+    {
+      "scope": "variant",
+      "genome_id": "g_02_conflict",
+      "state": "QC",
+      "at": "2026-12-27T09:44:59Z"
+    },
+    {
+      "scope": "variant",
+      "genome_id": "g_02_conflict",
+      "state": "READY_FOR_PREDICTION",
+      "at": "2026-12-27T09:44:59Z",
+      "qc_passed": true
+    },
+    {
+      "scope": "variant",
+      "genome_id": "g_03_listicle",
+      "state": "CONCEPTS",
+      "at": "2026-12-27T09:44:59Z",
+      "pattern": "listicle"
+    },
+    {
+      "scope": "variant",
+      "genome_id": "g_03_listicle",
+      "state": "SCRIPT",
+      "at": "2026-12-27T09:44:59Z"
+    },
+    {
+      "scope": "variant",
+      "genome_id": "g_03_listicle",
+      "state": "STORYBOARD",
+      "at": "2026-12-27T09:44:59Z"
+    },
+    {
+      "scope": "variant",
+      "genome_id": "g_03_listicle",
+      "state": "ASSETS",
+      "at": "2026-12-27T09:44:59Z"
+    },
+    {
+      "scope": "variant",
+      "genome_id": "g_03_listicle",
+      "state": "ASSEMBLY",
+      "at": "2026-12-27T09:45:00Z"
+    },
+    {
+      "scope": "variant",
+      "genome_id": "g_03_listicle",
+      "state": "PACKAGING",
+      "at": "2026-12-27T09:45:19Z"
+    },
+    {
+      "scope": "variant",
+      "genome_id": "g_03_listicle",
+      "state": "QC",
+      "at": "2026-12-27T09:45:19Z"
+    },
+    {
+      "scope": "variant",
+      "genome_id": "g_03_listicle",
+      "state": "READY_FOR_PREDICTION",
+      "at": "2026-12-27T09:45:19Z",
+      "qc_passed": true
+    },
+    {
+      "scope": "project",
+      "state": "ASSEMBLY",
+      "at": "2026-12-27T09:45:19Z",
+      "variants": 3
+    },
+    {
+      "scope": "project",
+      "state": "PACKAGING",
+      "at": "2026-12-27T09:45:19Z"
+    },
+    {
+      "scope": "project",
+      "state": "QC",
+      "at": "2026-12-27T09:45:19Z",
+      "passed": true
+    },
+    {
+      "scope": "project",
+      "state": "READY_FOR_PREDICTION",
+      "at": "2026-12-27T09:45:19Z"
+    }
+  ],
+  "created_at": "2026-12-27T09:44:19Z",
+  "updated_at": "2026-12-27T09:45:19Z"
+}
